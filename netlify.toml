@@ -1,0 +1,4 @@
+# Plain HTML/CSS/JS site: nothing to compile, serve the repository root.
+[build]
+  command = "echo 'Static site: no build step'"
+  publish = "."
