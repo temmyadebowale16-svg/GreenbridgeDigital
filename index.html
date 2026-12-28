@@ -1,158 +1,551 @@
 <!doctype html>
 <html lang="en-NG">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>GreenbridgeDigital | Digital Marketing, Web Development & Cybersecurity in Nigeria</title>
-  <meta name="description" content="GreenbridgeDigital helps Nigerian businesses grow online through social media management, branding, web development, business analysis and cybersecurity consulting.">
-  <meta name="keywords" content="GreenbridgeDigital, digital marketing Nigeria, social media management Lagos, web development Nigeria, branding, business analysis, cybersecurity consulting">
-  <meta name="author" content="GreenbridgeDigital">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#092a1d">
-
-  <!-- Add your final live domain here before publishing. -->
-  <!-- <link rel="canonical" href="https://www.yourdomain.com/"> -->
-
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_NG">
-  <meta property="og:site_name" content="GreenbridgeDigital">
-  <meta property="og:title" content="GreenbridgeDigital | Digital Growth & Security">
-  <meta property="og:description" content="Helping Nigerian businesses grow online and protect their digital assets.">
-  <meta property="og:image" content="assets/greenbridge-logo.jpg">
-
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="GreenbridgeDigital | Digital Growth & Security">
-  <meta name="twitter:description" content="Social media management, branding, web development, business analysis and cybersecurity for Nigerian businesses.">
-  <meta name="twitter:image" content="assets/greenbridge-logo.jpg">
-
-  <link rel="icon" type="image/jpeg" href="assets/greenbridge-logo.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "GreenbridgeDigital",
-    "description": "Digital growth and protection services for businesses, including social media management, branding, web development, cybersecurity consulting and business analysis.",
-    "areaServed": {
-      "@type": "Country",
-      "name": "Nigeria"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Lagos",
-      "addressCountry": "NG"
-    },
-    "telephone": "+2349163597497",
-    "email": "greenbridgedigital01@gmail.com",
-    "image": "assets/greenbridge-logo.jpg",
-    "sameAs": [
-      "https://www.instagram.com/greenbridgedigital",
-      "https://www.facebook.com/GreenbridgeDigital"
-    ],
-    "knowsAbout": [
-      "Social media management",
-      "Branding",
-      "Web development",
-      "Cybersecurity consulting",
-      "Business analysis"
-    ]
-  }
-  </script>
-  <script src="script.js" defer></script>
-</head>
-
-<body>
-  <div class="top">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="GreenbridgeDigital home">
-        <img src="assets/greenbridge-logo.jpg" alt="GreenbridgeDigital logo" width="52" height="52">
-        <span>GreenbridgeDigital</span>
-      </a>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="sr-only">Toggle navigation</span>
-        <span></span><span></span><span></span>
-      </button>
-
-      <div class="nav-links" id="nav-links">
-        <a href="#services">Services</a>
-        <a href="#work">Our work</a>
-        <a href="#contact">Contact</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GreenbridgeDigital | Strategy. Digital Growth. Security.</title>
+    <meta
+      name="description"
+      content="GreenbridgeDigital brings business analysis, brand identity, social media management, web development and cybersecurity together to help businesses grow with confidence."
+    />
+    <meta
+      name="keywords"
+      content="GreenbridgeDigital, digital growth Nigeria, social media management, business analysis, web development, branding, cybersecurity"
+    />
+    <meta name="author" content="GreenbridgeDigital" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#092b20" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_NG" />
+    <meta property="og:site_name" content="GreenbridgeDigital" />
+    <meta
+      property="og:title"
+      content="GreenbridgeDigital | Your Digital Growth & Protection Partner"
+    />
+    <meta
+      property="og:description"
+      content="We help businesses make smarter moves, build a stronger digital presence and protect what they create."
+    />
+    <meta property="og:image" content="assets/greenbridge-logo.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="GreenbridgeDigital | Digital Growth & Security"
+    />
+    <meta
+      name="twitter:description"
+      content="Strategy, branding, digital growth, web development and cybersecurity in one connected partner."
+    />
+    <meta name="twitter:image" content="assets/greenbridge-logo.jpg" />
+    <link rel="icon" type="image/jpeg" href="assets/greenbridge-logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "GreenbridgeDigital",
+        "description": "A digital growth and protection partner offering business analysis, branding, social media management, web development and cybersecurity services.",
+        "areaServed": { "@type": "Country", "name": "Nigeria" },
+        "telephone": "+2349163597497",
+        "email": "greenbridgedigital01@gmail.com",
+        "image": "assets/greenbridge-logo.jpg",
+        "sameAs": [
+          "https://www.instagram.com/greenbridgedigital",
+          "https://www.facebook.com/GreenbridgeDigital"
+        ],
+        "knowsAbout": [
+          "Business analysis",
+          "Brand strategy",
+          "Graphic design and branding",
+          "Social media management",
+          "Web development",
+          "Cybersecurity"
+        ]
+      }
+    </script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <div class="container announcement-inner">
+        <span>Strategy-led digital solutions for ambitious businesses</span>
+        <a
+          href="https://wa.me/2349163597497"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Let's talk <span aria-hidden="true">↗</span></a
+        >
       </div>
-    </nav>
-  </div>
+    </div>
 
-  <header id="home">
-    <div class="in hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Digital Growth &amp; Protection Partner</p>
-        <h1>Digital growth and security for your business</h1>
-        <p>We help Nigerian small businesses in fashion, beauty, retail, accessories, real estate and e-commerce get seen online and stay safe.</p>
-        <a class="btn" href="https://wa.me/2349163597497" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a>
+    <header class="site-header">
+      <nav class="container nav" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="GreenbridgeDigital home">
+          <img
+            src="assets/greenbridge-logo.jpg"
+            alt="GreenbridgeDigital logo"
+            width="48"
+            height="48"
+          />
+          <span class="brand-name">GREENBRIDGE<span>DIGITAL</span></span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Open navigation menu"
+        >
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#about">Who we are</a>
+          <a href="#approach">Our approach</a>
+          <a href="#services">What we do</a>
+          <a href="#work">Our work</a>
+          <a class="nav-cta" href="#contact"
+            >Start a conversation <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span> Your Digital Growth &amp;
+              Protection Partner
+            </p>
+            <h1>
+              Build boldly.<br /><em>Grow intelligently.</em><br />Stay
+              protected.
+            </h1>
+            <p class="hero-intro">
+              Your business deserves more than scattered digital services. We
+              bring strategy, creativity, technology and security together to
+              help you move forward with confidence.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="button button-gold"
+                href="https://wa.me/2349163597497"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Let's build something <span aria-hidden="true">↗</span></a
+              >
+              <a class="text-link" href="#services"
+                >Explore what we do <span aria-hidden="true">↓</span></a
+              >
+            </div>
+            <div class="hero-note">
+              <span class="note-dot"></span> One connected partner. From
+              business insight to digital protection.
+            </div>
+          </div>
+          <div
+            class="hero-art"
+            aria-label="GreenbridgeDigital connects strategy, growth and digital protection"
+          >
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="art-card art-card-top">
+              <span class="art-icon">↗</span><span>Growth with direction</span>
+            </div>
+            <div class="art-core">
+              <div class="core-mark">G<span>+</span></div>
+              <p>GREENBRIDGE<br /><strong>DIGITAL</strong></p>
+              <small>Think · Build · Grow · Protect</small>
+            </div>
+            <div class="art-card art-card-bottom">
+              <span class="shield">◇</span><span>Confidence by design</span>
+            </div>
+            <div class="art-caption">
+              A smarter way to move your business forward.
+            </div>
+          </div>
+        </div>
+        <div class="hero-bottom container">
+          <span>Strategy</span><i></i><span>Creativity</span><i></i
+          ><span>Technology</span><i></i><span>Security</span>
+        </div>
+      </section>
+
+      <section class="intro-section section-pad" id="about">
+        <div class="container intro-grid">
+          <div>
+            <p class="section-label">01 / Who we are</p>
+            <h2>
+              We connect the pieces<br />behind <span>business progress.</span>
+            </h2>
+          </div>
+          <div class="intro-content">
+            <p class="lead">
+              GreenbridgeDigital is a hybrid digital solutions company built
+              around a simple belief: sustainable growth happens when the right
+              things work together.
+            </p>
+            <p>
+              We help businesses understand where they are, present themselves
+              with clarity, reach the right people, build useful digital
+              experiences and take security seriously. Instead of treating each
+              challenge in isolation, we connect the work into one purposeful
+              journey.
+            </p>
+            <a class="underlined-link" href="#approach"
+              >Discover our approach <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+        <div class="container values-strip">
+          <div>
+            <span>01</span><strong>Clarity before action</strong
+            ><small>Understand the business first.</small>
+          </div>
+          <div>
+            <span>02</span><strong>Creativity with purpose</strong
+            ><small>Make every digital touchpoint count.</small>
+          </div>
+          <div>
+            <span>03</span><strong>Growth with care</strong
+            ><small>Build with resilience and trust.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="approach-section section-pad" id="approach">
+        <div class="container">
+          <div class="section-heading light-heading">
+            <div>
+              <p class="section-label">02 / The Greenbridge method</p>
+              <h2>Four moves. <span>One direction.</span></h2>
+            </div>
+            <p>
+              We look at the bigger picture and connect each stage, so your
+              digital presence is not just active — it is working towards a
+              business goal.
+            </p>
+          </div>
+          <div class="approach-grid">
+            <article class="approach-card">
+              <span class="step">01</span>
+              <div class="step-icon">⌕</div>
+              <h3>Analyse</h3>
+              <p>
+                Understand your business, audience, challenges and opportunities
+                before choosing the next move.
+              </p>
+              <small>Business insight</small>
+            </article>
+            <article class="approach-card">
+              <span class="step">02</span>
+              <div class="step-icon">✳</div>
+              <h3>Build</h3>
+              <p>
+                Create a recognisable brand and digital foundation that
+                communicates your value clearly.
+              </p>
+              <small>Identity &amp; experience</small>
+            </article>
+            <article class="approach-card">
+              <span class="step">03</span>
+              <div class="step-icon">↗</div>
+              <h3>Grow</h3>
+              <p>
+                Strengthen visibility, engage the right audience and turn
+                attention into meaningful action.
+              </p>
+              <small>Digital presence</small>
+            </article>
+            <article class="approach-card">
+              <span class="step">04</span>
+              <div class="step-icon">◇</div>
+              <h3>Protect</h3>
+              <p>
+                Improve digital safety awareness and help safeguard the
+                accounts, platforms and assets you rely on.
+              </p>
+              <small>Digital security</small>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-section section-pad" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">03 / What we do</p>
+              <h2>
+                Everything your digital<br /><span
+                  >business needs to connect.</span
+                >
+              </h2>
+            </div>
+            <p>
+              Our services work independently or as part of a connected plan —
+              depending on what your business needs most.
+            </p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card service-featured">
+              <div class="service-top">
+                <span>01</span><span class="service-symbol">▤</span>
+              </div>
+              <h3>Business Analysis</h3>
+              <p>
+                Make informed decisions with a clearer view of your operations,
+                customers, processes and growth opportunities.
+              </p>
+              <a href="#contact" aria-label="Ask about Business Analysis"
+                >Explore service <span>↗</span></a
+              >
+            </article>
+            <article class="service-card">
+              <div class="service-top">
+                <span>02</span><span class="service-symbol">✳</span>
+              </div>
+              <h3>Branding &amp; Graphic Design</h3>
+              <p>
+                Build a consistent identity with thoughtful visuals and
+                communication that help people recognise your business.
+              </p>
+              <a
+                href="#contact"
+                aria-label="Ask about Branding and Graphic Design"
+                >Explore service <span>↗</span></a
+              >
+            </article>
+            <article class="service-card">
+              <div class="service-top">
+                <span>03</span><span class="service-symbol">◎</span>
+              </div>
+              <h3>Social Media Management</h3>
+              <p>
+                Bring structure to your social presence through planning,
+                publishing, community engagement and performance review.
+              </p>
+              <a href="#contact" aria-label="Ask about Social Media Management"
+                >Explore service <span>↗</span></a
+              >
+            </article>
+            <article class="service-card">
+              <div class="service-top">
+                <span>04</span><span class="service-symbol">⌘</span>
+              </div>
+              <h3>Web Development</h3>
+              <p>
+                Give your business a useful home online with responsive websites
+                designed around your goals and your customers.
+              </p>
+              <a href="#contact" aria-label="Ask about Web Development"
+                >Explore service <span>↗</span></a
+              >
+            </article>
+            <article class="service-card service-security">
+              <div class="service-top">
+                <span>05</span><span class="service-symbol">◇</span>
+              </div>
+              <h3>Cybersecurity</h3>
+              <p>
+                Build safer digital habits and strengthen the protection of your
+                business accounts, information and online assets.
+              </p>
+              <a href="#contact" aria-label="Ask about Cybersecurity"
+                >Explore service <span>↗</span></a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="difference-section section-pad">
+        <div class="container difference-grid">
+          <div class="difference-visual">
+            <div class="visual-ring ring-a"></div>
+            <div class="visual-ring ring-b"></div>
+            <div class="visual-center">
+              <span>GB</span><small>CONNECTED<br />SOLUTIONS</small>
+            </div>
+            <div class="visual-tag tag-one">Business insight</div>
+            <div class="visual-tag tag-two">Digital presence</div>
+            <div class="visual-tag tag-three">Protection</div>
+          </div>
+          <div class="difference-copy">
+            <p class="section-label">04 / Why GreenbridgeDigital</p>
+            <h2>
+              Not just more services.<br /><span
+                >A more connected way to grow.</span
+              >
+            </h2>
+            <p class="difference-lead">
+              Your brand, website, social platforms and digital security all
+              shape the way people experience your business.
+            </p>
+            <ul class="check-list">
+              <li>
+                <span>✓</span>
+                <div>
+                  <strong>A wider business view</strong
+                  ><small
+                    >We start by understanding the goal, not simply selling a
+                    task.</small
+                  >
+                </div>
+              </li>
+              <li>
+                <span>✓</span>
+                <div>
+                  <strong>Joined-up digital thinking</strong
+                  ><small
+                    >Strategy, creative work and technology support one
+                    another.</small
+                  >
+                </div>
+              </li>
+              <li>
+                <span>✓</span>
+                <div>
+                  <strong>Growth that considers security</strong
+                  ><small
+                    >We include digital protection in the conversation from the
+                    start.</small
+                  >
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="industries-section">
+        <div class="container industries-inner">
+          <div>
+            <p class="section-label">05 / Who we work with</p>
+            <h2>Built to support<br /><span>business at every stage.</span></h2>
+          </div>
+          <div class="industry-tags">
+            <span>Retail &amp; E-commerce</span
+            ><span>Fashion &amp; Lifestyle</span><span>Real Estate</span
+            ><span>Education</span><span>Beauty &amp; Wellness</span
+            ><span>Growing businesses</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="work-section section-pad" id="work">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">06 / Selected experience</p>
+              <h2>
+                Work and relationships<br /><span>that keep us moving.</span>
+              </h2>
+            </div>
+            <p>
+              A selection of organisations and business names associated with
+              our experience. Ask us about the work relevant to your project.
+            </p>
+          </div>
+          <div class="work-grid">
+            <div class="work-item">
+              <span>01</span><strong>Bams Collection</strong
+              ><small>Fashion &amp; retail</small>
+            </div>
+            <div class="work-item">
+              <span>02</span><strong>MayorFashionpreneur</strong
+              ><small>Fashion &amp; personal brand</small>
+            </div>
+            <div class="work-item">
+              <span>03</span><strong>Klimax Homes</strong
+              ><small>Real estate</small>
+            </div>
+            <div class="work-item">
+              <span>04</span><strong>Saint John Paul II Group of Schools</strong
+              ><small>Education</small>
+            </div>
+            <div class="work-item">
+              <span>05</span><strong>Saint Alex Education Consult</strong
+              ><small>Education services</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" id="contact">
+        <div class="container cta-inner">
+          <div>
+            <p class="section-label">07 / Your next move</p>
+            <h2>Let's make your next<br /><em>digital move count.</em></h2>
+            <p>
+              Tell us where your business is today and where you want it to go.
+              We'll start with a conversation.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a
+              class="button button-gold"
+              href="https://wa.me/2349163597497"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Start on WhatsApp <span aria-hidden="true">↗</span></a
+            >
+            <a
+              class="contact-email"
+              href="mailto:greenbridgedigital01@gmail.com"
+              >greenbridgedigital01@gmail.com</a
+            >
+            <a class="contact-phone" href="tel:+2349163597497"
+              >+234 916 359 7497</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="#home"
+          ><img
+            src="assets/greenbridge-logo.jpg"
+            alt=""
+            width="44"
+            height="44"
+          /><span class="brand-name">GREENBRIDGE<span>DIGITAL</span></span></a
+        >
+        <p>
+          Helping businesses grow online with strategy, creativity, technology
+          and digital protection.
+        </p>
+        <div class="footer-social">
+          <a
+            href="https://www.instagram.com/greenbridgedigital"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram ↗</a
+          ><a
+            href="https://www.facebook.com/GreenbridgeDigital"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook ↗</a
+          ><a href="mailto:greenbridgedigital01@gmail.com">Email ↗</a>
+        </div>
       </div>
-      <img class="hero-logo" src="assets/greenbridge-logo.jpg" alt="GreenbridgeDigital brand logo">
-    </div>
-  </header>
-
-  <main>
-    <section class="in" id="services" aria-labelledby="services-title">
-      <p class="section-kicker">How we help</p>
-      <h2 id="services-title">Digital services that move your business forward</h2>
-      <dl class="services-grid">
-        <div>
-          <dt>Social media management</dt>
-          <dd>We plan, create and post content so your pages stay active.</dd>
-        </div>
-        <div>
-          <dt>Branding</dt>
-          <dd>A consistent name, look and voice that customers recognise.</dd>
-        </div>
-        <div>
-          <dt>Web development</dt>
-          <dd>Websites that show what you sell and make it easy to reach you.</dd>
-        </div>
-        <div>
-          <dt>Cybersecurity consulting</dt>
-          <dd>Find and fix the weak points in your accounts and systems.</dd>
-        </div>
-        <div>
-          <dt>Business analysis</dt>
-          <dd>Understand what is working and decide what to do next.</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="in work-section" id="work" aria-labelledby="work-title">
-      <p class="section-kicker">Selected experience</p>
-      <h2 id="work-title">Our work</h2>
-      <ul class="work-list">
-        <li>Bams Collection</li>
-        <li>MayorFashionpreneur</li>
-        <li>Klimax Homes</li>
-        <li>Saint John Paul II Group of Schools</li>
-        <li>Saint Alex Education Consult</li>
-      </ul>
-    </section>
-  </main>
-
-  <footer id="contact">
-    <div class="in">
-      <p class="section-kicker">Let's work together</p>
-      <h2>Talk to us</h2>
-      <address>
-        <p>Phone: <a href="tel:+2349163597497">0916 359 7497</a></p>
-        <p>Email: <a href="mailto:greenbridgedigital01@gmail.com">greenbridgedigital01@gmail.com</a></p>
-        <p>Instagram: <a href="https://www.instagram.com/greenbridgedigital" target="_blank" rel="noopener noreferrer">@greenbridgedigital</a></p>
-        <p>Facebook: <a href="https://www.facebook.com/GreenbridgeDigital" target="_blank" rel="noopener noreferrer">GreenbridgeDigital</a></p>
-      </address>
-      <a class="btn" href="https://wa.me/2349163597497" target="_blank" rel="noopener noreferrer">Send a WhatsApp message</a>
-      <small>&copy; <span id="current-year">2026</span> GreenbridgeDigital. Digital Growth &amp; Security.</small>
-    </div>
-  </footer>
-</body>
+      <div class="container footer-bottom">
+        <span
+          >© <span id="current-year">2026</span> GreenbridgeDigital. All rights
+          reserved.</span
+        ><span>Digital Growth &amp; Protection Partner · Nigeria</span
+        ><a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
 </html>
